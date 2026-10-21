@@ -1,0 +1,47 @@
+name: 💡 Suggest a concept
+description: Propose a concept the encyclopedia should explain
+labels: ["new concept"]
+body:
+  - type: input
+    id: concept
+    attributes:
+      label: Concept name
+      placeholder: e.g. Speculative decoding
+    validations:
+      required: true
+  - type: dropdown
+    id: part
+    attributes:
+      label: Which part does it belong to?
+      options:
+        - 01 · Foundations of LLMs
+        - 02 · Prompting & Reasoning
+        - 03 · Agents
+        - 04 · Multi-Agent Systems & Protocols
+        - 05 · Retrieval & Knowledge (RAG)
+        - 06 · Evaluation
+        - 07 · Safety & Security
+        - 08 · Production
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters
+      description: One or two sentences — who needs this explained, and why now?
+    validations:
+      required: true
+  - type: textarea
+    id: refs
+    attributes:
+      label: Key references
+      description: The original paper or spec, plus any great explainers.
+      placeholder: "- Author et al., Year. Title. https://..."
+  - type: checkboxes
+    id: write
+    attributes:
+      label: Contribution
+      options:
+        - label: I'd like to write this entry myself
+        - label: I can write the Arabic version

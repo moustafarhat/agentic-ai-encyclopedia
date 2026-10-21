@@ -1,0 +1,21 @@
+name: 🌐 Translation / terminology
+description: Improve the Arabic, suggest a better term, or volunteer for a new language — تحسين الترجمة أو المصطلحات
+labels: ["translation"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type
+      options:
+        - Improve an Arabic entry · تحسين مدخل عربي
+        - Suggest a better Arabic term · اقتراح مصطلح أفضل
+        - Volunteer for a new language
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details · التفاصيل
+      description: Which entry or term, what you suggest, and why (sources such as Arabic academies or university courses are welcome).
+    validations:
+      required: true

@@ -1,0 +1,32 @@
+name: 🛠️ Report an error
+description: Something is wrong, unclear, outdated, or a link is broken
+labels: ["correction"]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Entry
+      description: Path or link to the entry
+      placeholder: en/03-agents/react.md
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem?
+      options:
+        - Factually wrong
+        - Unclear or confusing
+        - Outdated
+        - Broken or wrong reference
+        - Translation issue
+        - Typo / formatting
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Quote the problematic text and explain what's wrong. A source for the correction helps a lot.
+    validations:
+      required: true
