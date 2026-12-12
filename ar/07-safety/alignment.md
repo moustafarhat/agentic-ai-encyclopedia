@@ -57,3 +57,9 @@ summary: جعل أنظمة الذكاء الاصطناعي تسعى إلى ال�
 5. Greenblatt et al., 2024. *Alignment faking in large language models.* https://arxiv.org/abs/2412.14093
 6. Sharma et al., 2023. *Towards Understanding Sycophancy in Language Models.* https://arxiv.org/abs/2310.13548
 7. Brian Christian, 2020. *The Alignment Problem* (كتاب). https://brianchristian.org/the-alignment-problem/
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

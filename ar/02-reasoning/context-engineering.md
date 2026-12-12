@@ -53,3 +53,9 @@ summary: تقرير المعلومات التي تدخل سياق النموذج
 2. LangChain, 2025. *Context Engineering for Agents.* https://www.langchain.com/blog/context-engineering-for-agents
 3. Liu et al., 2023. *Lost in the Middle: How Language Models Use Long Contexts.* https://arxiv.org/abs/2307.03172
 4. Anthropic, 2025. *Writing effective tools for agents — with agents.* https://www.anthropic.com/engineering/writing-tools-for-agents
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

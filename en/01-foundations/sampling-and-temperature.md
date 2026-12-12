@@ -49,3 +49,9 @@ Other strategies: **beam search** (keep several candidate sequences — common i
 1. Holtzman et al., 2019. *The Curious Case of Neural Text Degeneration* (nucleus sampling). https://arxiv.org/abs/1904.09751
 2. Fan, Lewis & Dauphin, 2018. *Hierarchical Neural Story Generation* (top-k sampling). https://arxiv.org/abs/1805.04833
 3. Hugging Face, 2020. *How to generate text: using different decoding methods.* https://huggingface.co/blog/how-to-generate
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

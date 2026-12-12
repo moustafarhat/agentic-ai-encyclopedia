@@ -202,9 +202,14 @@ If this helped you understand something, **star the repo** — it's the simplest
 
 ## 👥 Contributors
 
-<a href="https://github.com/moustafarhat/agentic-ai-encyclopedia/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=moustafarhat/agentic-ai-encyclopedia" alt="Contributors" />
-</a>
+<!-- CONTRIBUTORS:START -->
+**Contributors: 1** — the people who write, translate and correct this encyclopedia. Every entry names who wrote it, and your name is added automatically once your pull request is merged — [see everyone and what they did →](CONTRIBUTORS.md)
+
+<table>
+<tr><td align="center" valign="top" width="14%"><a href="https://github.com/moustafarhat"><img src="https://github.com/moustafarhat.png?size=128" width="64" height="64" alt="moustafarhat"><br><sub><b>Moustafa Farhat</b></sub></a><br><sub>✍️ 58 written · 🌐 58 in Arabic</sub></td></tr>
+</table>
+
+<!-- CONTRIBUTORS:END -->
 
 ## 📄 License & citation
 

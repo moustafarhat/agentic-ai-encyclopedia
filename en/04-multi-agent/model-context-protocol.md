@@ -61,3 +61,9 @@ Transport: messages are **JSON-RPC 2.0** over **stdio** (local servers launched 
 2. Model Context Protocol — official site and specification. https://modelcontextprotocol.io
 3. MCP GitHub organization (SDKs, reference servers). https://github.com/modelcontextprotocol
 4. Hou et al., 2025. *Model Context Protocol (MCP): Landscape, Security Threats, and Future Research Directions.* https://arxiv.org/abs/2503.23278
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

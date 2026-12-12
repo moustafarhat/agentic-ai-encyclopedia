@@ -54,3 +54,9 @@ summary: فتح الصندوق الأسود — إيجاد الخصائص وال
 4. Lindsey et al., 2025. *On the Biology of a Large Language Model.* https://transformer-circuits.pub/2025/attribution-graphs/biology.html
 5. Olah et al., 2020. *Zoom In: An Introduction to Circuits.* https://distill.pub/2020/circuits/zoom-in/
 6. Neel Nanda. *A Comprehensive Mechanistic Interpretability Explainer & Glossary.* https://www.neelnanda.io/mechanistic-interpretability/glossary
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

@@ -48,3 +48,9 @@ summary: روافع عملية لجعل تطبيقات النماذج اللغو
 3. Chen, Zaharia & Zou, 2023. *FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance.* https://arxiv.org/abs/2305.05176
 4. Ong et al., 2024. *RouteLLM: Learning to Route LLMs with Preference Data.* https://arxiv.org/abs/2406.18665
 5. Anthropic. *Message Batches API.* https://docs.anthropic.com/en/docs/build-with-claude/batch-processing
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

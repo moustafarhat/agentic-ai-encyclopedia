@@ -46,3 +46,9 @@ summary: تنخفض الخسارة بشكل متوقَّع كلما زادت ا�
 3. Wei et al., 2022. *Emergent Abilities of Large Language Models.* https://arxiv.org/abs/2206.07682
 4. Schaeffer, Miranda & Koyejo, 2023. *Are Emergent Abilities of Large Language Models a Mirage?* https://arxiv.org/abs/2304.15004
 5. Rich Sutton, 2019. *The Bitter Lesson.* http://www.incompleteideas.net/IncIdeas/BitterLesson.html
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

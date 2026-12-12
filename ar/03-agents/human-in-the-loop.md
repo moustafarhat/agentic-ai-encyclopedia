@@ -62,3 +62,9 @@ flowchart LR
 2. Shavit et al. (OpenAI), 2023. *Practices for Governing Agentic AI Systems.* https://openai.com/index/practices-for-governing-agentic-ai-systems/
 3. LangGraph documentation. *Human-in-the-loop.* https://langchain-ai.github.io/langgraph/concepts/human_in_the_loop/
 4. Amershi et al., 2019. *Guidelines for Human-AI Interaction* (CHI). https://www.microsoft.com/en-us/research/publication/guidelines-for-human-ai-interaction/
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

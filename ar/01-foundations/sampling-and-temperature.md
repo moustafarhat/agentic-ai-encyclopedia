@@ -49,3 +49,9 @@ p_i = exp(z_i / T) / Σ_j exp(z_j / T)
 1. Holtzman et al., 2019. *The Curious Case of Neural Text Degeneration* (nucleus sampling). https://arxiv.org/abs/1904.09751
 2. Fan, Lewis & Dauphin, 2018. *Hierarchical Neural Story Generation* (top-k sampling). https://arxiv.org/abs/1805.04833
 3. Hugging Face, 2020. *How to generate text: using different decoding methods.* https://huggingface.co/blog/how-to-generate
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

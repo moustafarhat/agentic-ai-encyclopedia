@@ -62,3 +62,9 @@ Most frameworks support [MCP](../04-multi-agent/model-context-protocol.md) for t
 6. CrewAI. https://github.com/crewAIInc/crewAI
 7. Hugging Face smolagents. https://github.com/huggingface/smolagents
 8. LlamaIndex. https://github.com/run-llama/llama_index
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

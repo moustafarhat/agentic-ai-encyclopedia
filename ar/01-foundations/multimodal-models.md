@@ -52,3 +52,9 @@ flowchart LR
 3. Liu et al., 2023. *Visual Instruction Tuning* (LLaVA). https://arxiv.org/abs/2304.08485
 4. Ho, Jain & Abbeel, 2020. *Denoising Diffusion Probabilistic Models.* https://arxiv.org/abs/2006.11239
 5. Radford et al., 2022. *Robust Speech Recognition via Large-Scale Weak Supervision* (Whisper). https://arxiv.org/abs/2212.04356
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

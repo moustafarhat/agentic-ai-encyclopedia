@@ -52,3 +52,9 @@ CoT is the foundation for many later techniques: [Self-consistency](self-consist
 3. Nye et al., 2021. *Show Your Work: Scratchpads for Intermediate Computation with Language Models.* https://arxiv.org/abs/2112.00114
 4. Turpin et al., 2023. *Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting.* https://arxiv.org/abs/2305.04388
 5. Zhou et al., 2022. *Least-to-Most Prompting Enables Complex Reasoning in Large Language Models.* https://arxiv.org/abs/2205.10625
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

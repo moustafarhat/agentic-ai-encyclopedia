@@ -61,3 +61,9 @@ Tools: Llama Guard and similar safety classifiers, NVIDIA NeMo Guardrails, Guard
 3. OWASP. *Top 10 for LLM Applications* (Excessive Agency, Sensitive Information Disclosure…). https://genai.owasp.org/llm-top-10/
 4. NIST, 2024. *AI Risk Management Framework: Generative AI Profile* (NIST AI 600-1). https://doi.org/10.6028/NIST.AI.600-1
 5. Anthropic. *Claude Code sandboxing.* https://www.anthropic.com/engineering/claude-code-sandboxing
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

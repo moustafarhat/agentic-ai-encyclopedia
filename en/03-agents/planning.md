@@ -57,3 +57,9 @@ Classical AI planning (STRIPS, PDDL) can also be combined with LLMs: the LLM tra
 4. Huang et al., 2024. *Understanding the planning of LLM agents: A survey.* https://arxiv.org/abs/2402.02716
 5. Valmeekam et al., 2023. *On the Planning Abilities of Large Language Models — A Critical Investigation.* https://arxiv.org/abs/2305.15771
 6. Liu et al., 2023. *LLM+P: Empowering Large Language Models with Optimal Planning Proficiency.* https://arxiv.org/abs/2304.11477
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

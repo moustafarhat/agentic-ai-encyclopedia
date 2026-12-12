@@ -58,3 +58,9 @@ sequenceDiagram
 2. A2A Protocol — specification and documentation. https://a2a-protocol.org
 3. A2A GitHub repository. https://github.com/a2aproject/A2A
 4. Linux Foundation, 2025. *Linux Foundation Launches the Agent2Agent Protocol Project.* https://www.linuxfoundation.org/press/linux-foundation-launches-the-agent2agent-protocol-project-to-enable-secure-intelligent-communication-between-ai-agents
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

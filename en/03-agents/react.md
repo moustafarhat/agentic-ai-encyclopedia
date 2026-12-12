@@ -62,3 +62,9 @@ In the original paper the format was taught with a few in-context examples. Toda
 2. Project page with prompts and code. https://react-lm.github.io
 3. Press et al., 2022. *Measuring and Narrowing the Compositionality Gap in Language Models* (Self-Ask). https://arxiv.org/abs/2210.03350
 4. Karpas et al., 2022. *MRKL Systems: A modular, neuro-symbolic architecture.* https://arxiv.org/abs/2205.00445
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

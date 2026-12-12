@@ -48,3 +48,9 @@ A 70-billion-parameter model in 16-bit precision needs about 140 GB just for its
 3. Frantar et al., 2022. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* https://arxiv.org/abs/2210.17323
 4. Lin et al., 2023. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* https://arxiv.org/abs/2306.00978
 5. llama.cpp (local inference and GGUF format). https://github.com/ggml-org/llama.cpp
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

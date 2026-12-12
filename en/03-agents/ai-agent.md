@@ -64,3 +64,9 @@ Levels of autonomy range from "suggests an action, a human approves" ([Human-in-
 3. Wang et al., 2023. *A Survey on Large Language Model based Autonomous Agents.* https://arxiv.org/abs/2308.11432
 4. Xi et al., 2023. *The Rise and Potential of Large Language Model Based Agents: A Survey.* https://arxiv.org/abs/2309.07864
 5. Russell & Norvig. *Artificial Intelligence: A Modern Approach* (the classical definition of an agent). https://aima.cs.berkeley.edu
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

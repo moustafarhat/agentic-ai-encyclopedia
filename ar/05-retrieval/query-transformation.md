@@ -52,3 +52,9 @@ flowchart LR
 2. Zheng et al., 2023. *Take a Step Back: Evoking Reasoning via Abstraction in Large Language Models.* https://arxiv.org/abs/2310.06117
 3. Ma et al., 2023. *Query Rewriting for Retrieval-Augmented Large Language Models.* https://arxiv.org/abs/2305.14283
 4. Press et al., 2022. *Measuring and Narrowing the Compositionality Gap in Language Models* (Self-Ask). https://arxiv.org/abs/2210.03350
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

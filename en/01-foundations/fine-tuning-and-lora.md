@@ -56,3 +56,9 @@ Other **parameter-efficient fine-tuning (PEFT)** methods include adapters, prefi
 3. Wei et al., 2021. *Finetuned Language Models Are Zero-Shot Learners* (FLAN, instruction tuning). https://arxiv.org/abs/2109.01652
 4. Zhou et al., 2023. *LIMA: Less Is More for Alignment.* https://arxiv.org/abs/2305.11206
 5. Hugging Face. *PEFT documentation.* https://huggingface.co/docs/peft
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

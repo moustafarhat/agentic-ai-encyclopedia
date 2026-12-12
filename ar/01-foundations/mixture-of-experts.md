@@ -55,3 +55,9 @@ flowchart LR
 3. Jiang et al., 2024. *Mixtral of Experts.* https://arxiv.org/abs/2401.04088
 4. DeepSeek-AI, 2024. *DeepSeek-V3 Technical Report.* https://arxiv.org/abs/2412.19437
 5. Hugging Face, 2023. *Mixture of Experts Explained.* https://huggingface.co/blog/moe
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

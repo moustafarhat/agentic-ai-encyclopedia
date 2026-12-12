@@ -56,3 +56,9 @@ Research suggests that much of the benefit comes from showing the *format and la
 3. Olsson et al., 2022. *In-context Learning and Induction Heads.* https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html
 4. Agarwal et al., 2024. *Many-Shot In-Context Learning.* https://arxiv.org/abs/2404.11018
 5. Zhao et al., 2021. *Calibrate Before Use: Improving Few-Shot Performance of Language Models.* https://arxiv.org/abs/2102.09690
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

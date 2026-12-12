@@ -54,3 +54,9 @@ flowchart LR
 1. Wang et al., 2022. *Self-Consistency Improves Chain of Thought Reasoning in Language Models.* https://arxiv.org/abs/2203.11171
 2. Chen et al., 2023. *Universal Self-Consistency for Large Language Model Generation.* https://arxiv.org/abs/2311.17311
 3. Cobbe et al., 2021. *Training Verifiers to Solve Math Word Problems* (best-of-N with a verifier; GSM8K). https://arxiv.org/abs/2110.14168
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

@@ -57,3 +57,9 @@ flowchart TB
 2. Anthropic, 2024. *Building effective agents* (orchestrator–workers). https://www.anthropic.com/engineering/building-effective-agents
 3. Anthropic. *Claude Code sub-agents documentation.* https://docs.anthropic.com/en/docs/claude-code/sub-agents
 4. Shen et al., 2023. *HuggingGPT: Solving AI Tasks with ChatGPT and its Friends in Hugging Face.* https://arxiv.org/abs/2303.17580
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

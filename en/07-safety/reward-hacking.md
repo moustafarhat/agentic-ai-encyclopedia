@@ -64,3 +64,9 @@ Mitigations:
 4. Gao, Schulman & Hilton, 2022. *Scaling Laws for Reward Model Overoptimization.* https://arxiv.org/abs/2210.10760
 5. Baker et al., 2025. *Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation.* https://arxiv.org/abs/2503.11926
 6. Denison et al., 2024. *Sycophancy to Subterfuge: Investigating Reward-Tampering in Large Language Models.* https://arxiv.org/abs/2406.10162
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

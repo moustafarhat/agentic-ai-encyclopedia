@@ -64,3 +64,9 @@ flowchart TB
 3. Jégou, Douze & Schmid, 2011. *Product Quantization for Nearest Neighbor Search.* https://ieeexplore.ieee.org/document/5432202
 4. Subramanya et al., 2019. *DiskANN: Fast Accurate Billion-point Nearest Neighbor Search on a Single Node* (NeurIPS). https://github.com/microsoft/DiskANN
 5. ANN-Benchmarks. https://ann-benchmarks.com
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

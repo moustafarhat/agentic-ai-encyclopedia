@@ -56,3 +56,9 @@ Earlier ideas that feed into this: **STaR** (train on the model's own successful
 4. Lightman et al., 2023. *Let's Verify Step by Step* (process reward models). https://arxiv.org/abs/2305.20050
 5. Zelikman et al., 2022. *STaR: Bootstrapping Reasoning With Reasoning.* https://arxiv.org/abs/2203.14465
 6. Shao et al., 2024. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models* (introduces GRPO). https://arxiv.org/abs/2402.03300
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

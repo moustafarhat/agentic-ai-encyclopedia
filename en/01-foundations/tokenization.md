@@ -54,3 +54,9 @@ At inference time, the learned merges are applied to new text to produce token I
 2. Kudo & Richardson, 2018. *SentencePiece: A simple and language independent subword tokenizer.* https://arxiv.org/abs/1808.06226
 3. Petrov et al., 2023. *Language Model Tokenizers Introduce Unfairness Between Languages.* https://arxiv.org/abs/2305.15425
 4. Andrej Karpathy, 2024. *Let's build the GPT Tokenizer* (video). https://www.youtube.com/watch?v=zduSFxRajkE
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

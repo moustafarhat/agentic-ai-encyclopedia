@@ -62,3 +62,9 @@ sequenceDiagram
 4. Simon Willison, 2025. *The lethal trifecta for AI agents.* https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/
 5. Simon Willison, 2023. *The Dual LLM pattern for building AI assistants that can resist prompt injection.* https://simonwillison.net/2023/Apr/25/dual-llm-pattern/
 6. Debenedetti et al., 2024. *AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents.* https://arxiv.org/abs/2406.13352
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

@@ -56,3 +56,9 @@ summary: نماذج مدرَّبة بالتعلّم المعزَّز على ال
 4. Lightman et al., 2023. *Let's Verify Step by Step* (process reward models). https://arxiv.org/abs/2305.20050
 5. Zelikman et al., 2022. *STaR: Bootstrapping Reasoning With Reasoning.* https://arxiv.org/abs/2203.14465
 6. Shao et al., 2024. *DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models* (GRPO). https://arxiv.org/abs/2402.03300
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

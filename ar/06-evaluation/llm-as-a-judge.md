@@ -55,3 +55,9 @@ summary: استخدام نموذج قوي لتقييم المخرجات وفق �
 3. Gu et al., 2024. *A Survey on LLM-as-a-Judge.* https://arxiv.org/abs/2411.15594
 4. Panickssery, Bowman & Feng, 2024. *LLM Evaluators Recognize and Favor Their Own Generations.* https://arxiv.org/abs/2404.13076
 5. Hamel Husain, 2024. *Creating a LLM-as-a-Judge That Drives Business Results.* https://hamel.dev/blog/posts/llm-judge/
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

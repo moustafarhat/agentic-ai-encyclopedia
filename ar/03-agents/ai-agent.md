@@ -64,3 +64,9 @@ flowchart LR
 3. Wang et al., 2023. *A Survey on Large Language Model based Autonomous Agents.* https://arxiv.org/abs/2308.11432
 4. Xi et al., 2023. *The Rise and Potential of Large Language Model Based Agents: A Survey.* https://arxiv.org/abs/2309.07864
 5. Russell & Norvig. *Artificial Intelligence: A Modern Approach* (التعريف الكلاسيكي للوكيل). https://aima.cs.berkeley.edu
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

@@ -56,3 +56,9 @@ The field evolved from **naive RAG** (the pipeline above) to **advanced RAG** (q
 3. Gao et al., 2023. *Retrieval-Augmented Generation for Large Language Models: A Survey.* https://arxiv.org/abs/2312.10997
 4. Anthropic, 2024. *Introducing Contextual Retrieval.* https://www.anthropic.com/news/contextual-retrieval
 5. Es et al., 2023. *RAGAS: Automated Evaluation of Retrieval Augmented Generation.* https://arxiv.org/abs/2309.15217
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

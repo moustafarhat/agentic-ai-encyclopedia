@@ -62,3 +62,9 @@ print(max(zip(prices, ["AAPL", "MSFT", "NVDA"])))
 4. Wang et al., 2024. *OpenHands: An Open Platform for AI Software Developers as Generalist Agents.* https://arxiv.org/abs/2407.16741
 5. Chen et al., 2021. *Evaluating Large Language Models Trained on Code* (Codex, HumanEval). https://arxiv.org/abs/2107.03374
 6. Anthropic. *Claude Code best practices.* https://www.anthropic.com/engineering/claude-code-best-practices
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

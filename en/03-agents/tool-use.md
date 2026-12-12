@@ -74,3 +74,9 @@ Models are trained (or, earlier, prompted — as in Toolformer) to decide *when*
 4. Anthropic. *Tool use with Claude.* https://docs.anthropic.com/en/docs/build-with-claude/tool-use/overview
 5. OpenAI. *Function calling.* https://platform.openai.com/docs/guides/function-calling
 6. Anthropic, 2025. *Writing effective tools for agents — with agents.* https://www.anthropic.com/engineering/writing-tools-for-agents
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->
