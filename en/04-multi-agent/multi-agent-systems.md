@@ -58,3 +58,9 @@ Communication happens via shared message history, a shared workspace (files, a b
 5. Qian et al., 2023. *ChatDev: Communicative Agents for Software Development.* https://arxiv.org/abs/2307.07924
 6. Cemri et al., 2025. *Why Do Multi-Agent LLM Systems Fail?* https://arxiv.org/abs/2503.13657
 7. Cognition, 2025. *Don't Build Multi-Agents.* https://cognition.ai/blog/dont-build-multi-agents
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

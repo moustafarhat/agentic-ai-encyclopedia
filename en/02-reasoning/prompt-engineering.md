@@ -61,3 +61,9 @@ flowchart LR
 2. OpenAI. *Prompt engineering guide.* https://platform.openai.com/docs/guides/prompt-engineering
 3. Schulhoff et al., 2024. *The Prompt Report: A Systematic Survey of Prompting Techniques.* https://arxiv.org/abs/2406.06608
 4. DAIR.AI. *Prompt Engineering Guide.* https://www.promptingguide.ai
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

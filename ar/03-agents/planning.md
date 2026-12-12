@@ -57,3 +57,9 @@ flowchart TB
 4. Huang et al., 2024. *Understanding the planning of LLM agents: A survey.* https://arxiv.org/abs/2402.02716
 5. Valmeekam et al., 2023. *On the Planning Abilities of Large Language Models — A Critical Investigation.* https://arxiv.org/abs/2305.15771
 6. Liu et al., 2023. *LLM+P: Empowering Large Language Models with Optimal Planning Proficiency.* https://arxiv.org/abs/2304.11477
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

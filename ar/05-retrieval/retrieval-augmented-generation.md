@@ -57,3 +57,9 @@ flowchart LR
 3. Gao et al., 2023. *Retrieval-Augmented Generation for Large Language Models: A Survey.* https://arxiv.org/abs/2312.10997
 4. Anthropic, 2024. *Introducing Contextual Retrieval.* https://www.anthropic.com/news/contextual-retrieval
 5. Es et al., 2023. *RAGAS: Automated Evaluation of Retrieval Augmented Generation.* https://arxiv.org/abs/2309.15217
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

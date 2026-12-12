@@ -66,3 +66,9 @@ flowchart LR
 1. Anthropic, 2024. *Building effective agents.* https://www.anthropic.com/engineering/building-effective-agents
 2. Anthropic. *Agent patterns cookbook.* https://github.com/anthropics/anthropic-cookbook/tree/main/patterns/agents
 3. LangGraph documentation. *Workflows and agents.* https://langchain-ai.github.io/langgraph/tutorials/workflows/
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

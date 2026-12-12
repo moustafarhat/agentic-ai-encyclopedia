@@ -60,3 +60,9 @@ RRF_score(d) = Σ عبر القوائم  1 / (k + rank_in_list(d))      # k ≈ 
 3. Nogueira & Cho, 2019. *Passage Re-ranking with BERT.* https://arxiv.org/abs/1901.04085
 4. Khattab & Zaharia, 2020. *ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT.* https://arxiv.org/abs/2004.12832
 5. Thakur et al., 2021. *BEIR: A Heterogeneous Benchmark for Zero-shot Evaluation of Information Retrieval Models.* https://arxiv.org/abs/2104.08663
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

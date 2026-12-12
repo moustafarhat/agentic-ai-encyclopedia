@@ -58,3 +58,9 @@ Tools an agentic RAG system may have: vector search, keyword search, web search,
 3. Jeong et al., 2024. *Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language Models through Question Complexity.* https://arxiv.org/abs/2403.14403
 4. Trivedi et al., 2022. *Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions* (IRCoT). https://arxiv.org/abs/2212.10509
 5. Singh et al., 2025. *Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG.* https://arxiv.org/abs/2501.09136
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

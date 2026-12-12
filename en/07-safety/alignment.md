@@ -57,3 +57,9 @@ Empirical findings that shaped the field include *sleeper agents* (backdoored be
 5. Greenblatt et al., 2024. *Alignment faking in large language models.* https://arxiv.org/abs/2412.14093
 6. Sharma et al., 2023. *Towards Understanding Sycophancy in Language Models.* https://arxiv.org/abs/2310.13548
 7. Brian Christian, 2020. *The Alignment Problem* (book). https://brianchristian.org/the-alignment-problem/
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

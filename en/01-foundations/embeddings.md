@@ -53,3 +53,9 @@ cos(a, b) = (a · b) / (‖a‖ ‖b‖)      # 1 = same direction, 0 = unrelate
 2. Reimers & Gurevych, 2019. *Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks.* https://arxiv.org/abs/1908.10084
 3. Muennighoff et al., 2022. *MTEB: Massive Text Embedding Benchmark.* https://arxiv.org/abs/2210.07316
 4. Jay Alammar. *The Illustrated Word2vec.* https://jalammar.github.io/illustrated-word2vec/
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

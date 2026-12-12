@@ -1,0 +1,54 @@
+name: Publish dataset
+
+# Publishes every entry, in English and Arabic, as a dataset on Hugging Face,
+# so people can find the encyclopedia there and use it for RAG demos, evals
+# and teaching.
+#
+# Setup, once: create a write token at https://huggingface.co/settings/tokens
+# and add it as the repository secret HF_TOKEN; set the repository variable
+# HF_DATASET to the dataset id, e.g. your-hf-name/agentic-ai-encyclopedia.
+# Without them the job is skipped with a notice.
+
+on:
+  push:
+    branches: [main]
+    paths: ["en/**", "ar/**", "GLOSSARY.md", "scripts/export_dataset.py"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    if: github.repository == 'moustafarhat/agentic-ai-encyclopedia'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Build the dataset
+        run: python scripts/export_dataset.py dist
+
+      - name: Upload to Hugging Face
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_DATASET: ${{ vars.HF_DATASET }}
+        run: |
+          if [ -z "$HF_TOKEN" ] || [ -z "$HF_DATASET" ]; then
+            echo "::notice::HF_TOKEN or HF_DATASET is not set; skipping the Hugging Face upload."
+            exit 0
+          fi
+          pip install --quiet "huggingface_hub>=0.24"
+          python - <<'PY'
+          import os
+          from huggingface_hub import HfApi
+          api = HfApi(token=os.environ["HF_TOKEN"])
+          repo = os.environ["HF_DATASET"]
+          api.create_repo(repo, repo_type="dataset", exist_ok=True)
+          api.upload_folder(folder_path="dist", repo_id=repo, repo_type="dataset",
+                            commit_message="Update from GitHub")
+          print(f"Published https://huggingface.co/datasets/{repo}")
+          PY

@@ -61,3 +61,9 @@ Tool / function calling is the same mechanism: the tool's input schema constrain
 2. OpenAI, 2024. *Introducing Structured Outputs in the API.* https://openai.com/index/introducing-structured-outputs-in-the-api/
 3. Tam et al., 2024. *Let Me Speak Freely? A Study on the Impact of Format Restrictions on Performance of Large Language Models.* https://arxiv.org/abs/2408.02442
 4. JSON Schema specification. https://json-schema.org
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

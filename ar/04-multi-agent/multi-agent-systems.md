@@ -58,3 +58,9 @@ summary: عدة وكلاء بأدوار أو أدوات أو سياقات مخت
 5. Qian et al., 2023. *ChatDev: Communicative Agents for Software Development.* https://arxiv.org/abs/2307.07924
 6. Cemri et al., 2025. *Why Do Multi-Agent LLM Systems Fail?* https://arxiv.org/abs/2503.13657
 7. Cognition, 2025. *Don't Build Multi-Agents.* https://cognition.ai/blog/dont-build-multi-agents
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

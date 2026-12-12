@@ -54,3 +54,9 @@ cos(a, b) = (a · b) / (‖a‖ ‖b‖)      # 1 = الاتجاه نفسه، 0 
 2. Reimers & Gurevych, 2019. *Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks.* https://arxiv.org/abs/1908.10084
 3. Muennighoff et al., 2022. *MTEB: Massive Text Embedding Benchmark.* https://arxiv.org/abs/2210.07316
 4. Jay Alammar. *The Illustrated Word2vec.* https://jalammar.github.io/illustrated-word2vec/
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

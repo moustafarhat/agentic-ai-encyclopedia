@@ -57,3 +57,9 @@ flowchart LR
 3. Sumers et al., 2023. *Cognitive Architectures for Language Agents* (CoALA). https://arxiv.org/abs/2309.02427
 4. Zhang et al., 2024. *A Survey on the Memory Mechanism of Large Language Model based Agents.* https://arxiv.org/abs/2404.13501
 5. Wang et al., 2023. *Voyager: An Open-Ended Embodied Agent with Large Language Models* (مكتبة مهارات متنامية كذاكرة إجرائية). https://arxiv.org/abs/2305.16291
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

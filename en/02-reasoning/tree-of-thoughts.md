@@ -56,3 +56,9 @@ Related approaches: **Graph of Thoughts** (merge and refine thoughts, not just b
 2. Besta et al., 2023. *Graph of Thoughts: Solving Elaborate Problems with Large Language Models.* https://arxiv.org/abs/2308.09687
 3. Zhou et al., 2023. *Language Agent Tree Search Unifies Reasoning, Acting, and Planning in Language Models* (LATS). https://arxiv.org/abs/2310.04406
 4. Long, 2023. *Large Language Model Guided Tree-of-Thought.* https://arxiv.org/abs/2305.08291
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

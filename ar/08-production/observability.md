@@ -65,3 +65,9 @@ Trace: "Refund order #1042"                         12.4s  $0.031
 3. Arize Phoenix (تتبّع وتقييم مفتوح المصدر). https://github.com/Arize-ai/phoenix
 4. Hamel Husain, 2024. *Your AI Product Needs Evals.* https://hamel.dev/blog/posts/evals/
 5. Sigelman et al., 2010. *Dapper, a Large-Scale Distributed Systems Tracing Infrastructure* (Google). https://research.google/pubs/dapper-a-large-scale-distributed-systems-tracing-infrastructure/
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

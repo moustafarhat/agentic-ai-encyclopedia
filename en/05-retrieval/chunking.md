@@ -48,3 +48,9 @@ Two ideas fix the "lost context" problem:
 2. Günther et al., 2024. *Late Chunking: Contextual Chunk Embeddings Using Long-Context Embedding Models.* https://arxiv.org/abs/2409.04669
 3. Sarthi et al., 2024. *RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval.* https://arxiv.org/abs/2401.18059
 4. Pinecone. *Chunking Strategies for LLM Applications.* https://www.pinecone.io/learn/chunking-strategies/
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

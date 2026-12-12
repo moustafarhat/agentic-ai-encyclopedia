@@ -65,3 +65,9 @@ How teams use traces:
 3. Arize Phoenix (open-source tracing and evaluation). https://github.com/Arize-ai/phoenix
 4. Hamel Husain, 2024. *Your AI Product Needs Evals* (on looking at traces and error analysis). https://hamel.dev/blog/posts/evals/
 5. Sigelman et al., 2010. *Dapper, a Large-Scale Distributed Systems Tracing Infrastructure* (Google). https://research.google/pubs/dapper-a-large-scale-distributed-systems-tracing-infrastructure/
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

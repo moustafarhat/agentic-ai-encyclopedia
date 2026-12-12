@@ -46,3 +46,9 @@ A newer axis is **test-time compute**: spending more computation while answering
 3. Wei et al., 2022. *Emergent Abilities of Large Language Models.* https://arxiv.org/abs/2206.07682
 4. Schaeffer, Miranda & Koyejo, 2023. *Are Emergent Abilities of Large Language Models a Mirage?* https://arxiv.org/abs/2304.15004
 5. Rich Sutton, 2019. *The Bitter Lesson.* http://www.incompleteideas.net/IncIdeas/BitterLesson.html
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

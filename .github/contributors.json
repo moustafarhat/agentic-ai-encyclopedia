@@ -1,0 +1,13 @@
+{
+  "repository": "moustafarhat/agentic-ai-encyclopedia",
+  "ignore": [
+    "noreply@anthropic.com",
+    "noreply@github.com",
+    "dependabot[bot]",
+    "github-actions[bot]"
+  ],
+  "credit_commits": {
+    "a7d77ca9f05b7f7ab3acec5f39df517d87d05954": "moustafarhat"
+  },
+  "aliases": {}
+}

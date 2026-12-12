@@ -66,3 +66,9 @@ flowchart LR
 3. Hamel Husain, 2024. *Your AI Product Needs Evals.* https://hamel.dev/blog/posts/evals/
 4. Shankar et al., 2024. *Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences.* https://arxiv.org/abs/2404.12272
 5. Yao et al., 2024. *τ-bench* (pass^k reliability metric). https://arxiv.org/abs/2406.12045
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

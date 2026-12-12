@@ -62,3 +62,9 @@ summary: خريطة لمكتبات بناء الوكلاء — ماذا تجرّ
 6. CrewAI. https://github.com/crewAIInc/crewAI
 7. Hugging Face smolagents. https://github.com/huggingface/smolagents
 8. LlamaIndex. https://github.com/run-llama/llama_index
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

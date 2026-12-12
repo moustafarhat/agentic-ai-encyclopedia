@@ -56,3 +56,9 @@ flowchart LR
 3. Huang et al., 2023. *Large Language Models Cannot Self-Correct Reasoning Yet.* https://arxiv.org/abs/2310.01798
 4. Gou et al., 2023. *CRITIC: Large Language Models Can Self-Correct with Tool-Interactive Critiquing.* https://arxiv.org/abs/2305.11738
 5. Chen et al., 2023. *Teaching Large Language Models to Self-Debug.* https://arxiv.org/abs/2304.05128
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

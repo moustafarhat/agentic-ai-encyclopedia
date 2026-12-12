@@ -4,6 +4,19 @@ Thank you for helping make AI concepts understandable for everyone. This guide c
 
 > **بالعربية:** المساهمات بالعربية مرحّب بها جدًا — سواء تحسين الترجمة أو المصطلحات أو كتابة مداخل جديدة. يمكنك فتح Issue أو Pull Request بالعربية.
 
+## 🏅 You get credit, by name
+
+Every contribution is credited automatically — no need to add yourself anywhere:
+
+- **On the entry itself.** Each entry ends with a line naming who wrote the English version and who wrote the Arabic one. Merge a change to an entry and your GitHub name appears there.
+- **In [CONTRIBUTORS.md](CONTRIBUTORS.md)**, with your photo, your name and every entry you worked on.
+- **In the README**, on the contributors wall.
+- **Reported a mistake or suggested a concept?** When your issue is fixed, you're listed under *Ideas & fixes*.
+
+A workflow updates this every day from the git history, so use the GitHub account you want to be credited with. Co-authors (`Co-authored-by:` in the commit) are credited too. Don't edit the block between `<!-- CONTRIBUTORS:START -->` and `<!-- CONTRIBUTORS:END -->` by hand — it is regenerated.
+
+> **بالعربية:** يُذكر اسمك تلقائيًا في آخر كل مدخل تساهم فيه، وفي [قائمة المساهمين](CONTRIBUTORS.md) وفي الصفحة الرئيسية. ومن يبلّغ عن خطأ أو يقترح مفهومًا يُذكر أيضًا عند إصلاحه.
+
 ## Ground rules
 
 1. **Accuracy over hype.** Explain what a technique does, when it works, and when it doesn't. No marketing language.

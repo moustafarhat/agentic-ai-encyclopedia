@@ -48,3 +48,9 @@ summary: طريقتان لجعل النماذج أصغر وأرخص — تخزي
 3. Frantar et al., 2022. *GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers.* https://arxiv.org/abs/2210.17323
 4. Lin et al., 2023. *AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration.* https://arxiv.org/abs/2306.00978
 5. llama.cpp (التشغيل المحلي وصيغة GGUF). https://github.com/ggml-org/llama.cpp
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

@@ -56,3 +56,9 @@ flowchart LR
 4. Deng et al., 2023. *Mind2Web: Towards a Generalist Agent for the Web.* https://arxiv.org/abs/2306.06070
 5. Yang et al., 2023. *Set-of-Mark Prompting Unleashes Extraordinary Visual Grounding in GPT-4V.* https://arxiv.org/abs/2310.11441
 6. OpenAI, 2025. *Computer-Using Agent.* https://openai.com/index/computer-using-agent/
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

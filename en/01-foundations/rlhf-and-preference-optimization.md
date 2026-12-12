@@ -61,3 +61,9 @@ flowchart LR
 4. Rafailov et al., 2023. *Direct Preference Optimization: Your Language Model is Secretly a Reward Model.* https://arxiv.org/abs/2305.18290
 5. Schulman et al., 2017. *Proximal Policy Optimization Algorithms.* https://arxiv.org/abs/1707.06347
 6. Nathan Lambert. *RLHF Book.* https://rlhfbook.com
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

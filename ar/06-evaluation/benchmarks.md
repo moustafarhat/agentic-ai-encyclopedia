@@ -57,3 +57,9 @@ summary: مجموعات اختبار معيارية (MMLU وGSM8K وHumanEval و
 5. Liang et al., 2022. *Holistic Evaluation of Language Models* (HELM). https://arxiv.org/abs/2211.09110
 6. Chiang et al., 2024. *Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference.* https://arxiv.org/abs/2403.04132
 7. Phan et al., 2025. *Humanity's Last Exam.* https://arxiv.org/abs/2501.14249
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

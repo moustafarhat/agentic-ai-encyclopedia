@@ -54,3 +54,9 @@ summary: كيف يُقطَّع النص إلى وحدات جزئية (Tokens) ي
 2. Kudo & Richardson, 2018. *SentencePiece: A simple and language independent subword tokenizer.* https://arxiv.org/abs/1808.06226
 3. Petrov et al., 2023. *Language Model Tokenizers Introduce Unfairness Between Languages.* https://arxiv.org/abs/2305.15425
 4. Andrej Karpathy, 2024. *Let's build the GPT Tokenizer* (فيديو). https://www.youtube.com/watch?v=zduSFxRajkE
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

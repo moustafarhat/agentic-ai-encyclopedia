@@ -55,3 +55,9 @@ Design choices:
 3. Liang et al., 2023. *Encouraging Divergent Thinking in Large Language Models through Multi-Agent Debate.* https://arxiv.org/abs/2305.19118
 4. Khan et al., 2024. *Debating with More Persuasive LLMs Leads to More Truthful Answers.* https://arxiv.org/abs/2402.06782
 5. Chan et al., 2023. *ChatEval: Towards Better LLM-based Evaluators through Multi-Agent Debate.* https://arxiv.org/abs/2308.07201
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

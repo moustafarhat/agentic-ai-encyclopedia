@@ -173,6 +173,17 @@ flowchart RL
 
 إن أفادك هذا العمل، **ضع نجمة للمستودع** — إنها أبسط طريقة لمساعدة الآخرين على إيجاده. ومشاركة مدخل مع زميل يعاني من المفهوم نفسه تفيد أكثر.
 
+## 👥 المساهمون
+
+<!-- CONTRIBUTORS:START -->
+**عدد المساهمين: 1** — من يكتبون هذه الموسوعة ويترجمونها ويصحّحونها. كل مدخل يذكر أسماء من كتبه، ويُضاف اسمك تلقائيًا بعد دمج طلبك — [شاهد الجميع وما قدّموه ←](CONTRIBUTORS.md)
+
+<table>
+<tr><td align="center" valign="top" width="14%"><a href="https://github.com/moustafarhat"><img src="https://github.com/moustafarhat.png?size=128" width="64" height="64" alt="moustafarhat"><br><sub><b>Moustafa Farhat</b></sub></a><br><sub>🌐 58 بالعربية · ✍️ 58 بالإنجليزية</sub></td></tr>
+</table>
+
+<!-- CONTRIBUTORS:END -->
+
 ## 📄 الترخيص
 
 المحتوى مرخّص بـ **[CC BY 4.0](LICENSE)** — شارك وعدّل بحرية، بما في ذلك تجاريًا، مع نسب العمل لأصحابه.

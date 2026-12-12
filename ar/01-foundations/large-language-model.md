@@ -64,3 +64,9 @@ flowchart LR
 3. Brown et al., 2020. *Language Models are Few-Shot Learners* (GPT-3). https://arxiv.org/abs/2005.14165
 4. Zhao et al., 2023. *A Survey of Large Language Models.* https://arxiv.org/abs/2303.18223
 5. Andrej Karpathy, 2023. *Intro to Large Language Models* (محاضرة). https://www.youtube.com/watch?v=zjkBMFhNj_g
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

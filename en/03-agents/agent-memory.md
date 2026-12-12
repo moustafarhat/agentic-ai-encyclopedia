@@ -57,3 +57,9 @@ Key design decisions:
 3. Sumers et al., 2023. *Cognitive Architectures for Language Agents* (CoALA). https://arxiv.org/abs/2309.02427
 4. Zhang et al., 2024. *A Survey on the Memory Mechanism of Large Language Model based Agents.* https://arxiv.org/abs/2404.13501
 5. Wang et al., 2023. *Voyager: An Open-Ended Embodied Agent with Large Language Models* (a growing skill library as procedural memory). https://arxiv.org/abs/2305.16291
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

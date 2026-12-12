@@ -56,3 +56,9 @@ summary: حين يقرّر النموذج شيئًا خاطئًا أو بلا س
 3. Dhuliawala et al., 2023. *Chain-of-Verification Reduces Hallucination in Large Language Models.* https://arxiv.org/abs/2309.11495
 4. Kalai et al., 2025. *Why Language Models Hallucinate.* https://arxiv.org/abs/2509.04664
 5. Manakul, Liusie & Gales, 2023. *SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection.* https://arxiv.org/abs/2303.08896
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

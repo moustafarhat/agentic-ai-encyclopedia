@@ -56,3 +56,9 @@ Related ideas: **RAPTOR** builds a tree of recursive summaries instead of a grap
 3. Pan et al., 2023. *Unifying Large Language Models and Knowledge Graphs: A Roadmap.* https://arxiv.org/abs/2306.08302
 4. Sarthi et al., 2024. *RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval.* https://arxiv.org/abs/2401.18059
 5. Guo et al., 2024. *LightRAG: Simple and Fast Retrieval-Augmented Generation.* https://arxiv.org/abs/2410.05779
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

@@ -56,3 +56,9 @@ Notes on what these teach us:
 6. Yao et al., 2024. *τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains.* https://arxiv.org/abs/2406.12045
 7. Liu et al., 2023. *AgentBench: Evaluating LLMs as Agents.* https://arxiv.org/abs/2308.03688
 8. Kwa et al. (METR), 2025. *Measuring AI Ability to Complete Long Tasks.* https://arxiv.org/abs/2503.14499
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

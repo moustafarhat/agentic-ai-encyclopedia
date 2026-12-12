@@ -61,3 +61,9 @@ flowchart LR
 2. Model Context Protocol — الموقع الرسمي والمواصفة. https://modelcontextprotocol.io
 3. MCP GitHub organization (SDKs, reference servers). https://github.com/modelcontextprotocol
 4. Hou et al., 2025. *Model Context Protocol (MCP): Landscape, Security Threats, and Future Research Directions.* https://arxiv.org/abs/2503.23278
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

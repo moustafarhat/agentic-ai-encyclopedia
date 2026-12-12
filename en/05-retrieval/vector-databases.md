@@ -64,3 +64,9 @@ Beyond the index, a vector database provides metadata filtering ("only documents
 3. Jégou, Douze & Schmid, 2011. *Product Quantization for Nearest Neighbor Search.* https://ieeexplore.ieee.org/document/5432202
 4. Subramanya et al., 2019. *DiskANN: Fast Accurate Billion-point Nearest Neighbor Search on a Single Node* (NeurIPS). https://github.com/microsoft/DiskANN
 5. ANN-Benchmarks. https://ann-benchmarks.com
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

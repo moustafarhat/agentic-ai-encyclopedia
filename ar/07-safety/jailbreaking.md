@@ -59,3 +59,9 @@ summary: حيل تجعل النموذج يتجاهل تدريبه الأمني،
 5. Anil et al., 2024. *Many-shot Jailbreaking.* https://www.anthropic.com/research/many-shot-jailbreaking
 6. Chao et al., 2023. *Jailbreaking Black Box Large Language Models in Twenty Queries* (PAIR). https://arxiv.org/abs/2310.08419
 7. Sharma et al., 2025. *Constitutional Classifiers: Defending against Universal Jailbreaks.* https://arxiv.org/abs/2501.18837
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

@@ -57,3 +57,9 @@ Common metrics: **accuracy**, **exact match**, **pass@k** (probability that at l
 5. Liang et al., 2022. *Holistic Evaluation of Language Models* (HELM). https://arxiv.org/abs/2211.09110
 6. Chiang et al., 2024. *Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference.* https://arxiv.org/abs/2403.04132
 7. Phan et al., 2025. *Humanity's Last Exam.* https://arxiv.org/abs/2501.14249
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **Written by** [@moustafarhat](https://github.com/moustafarhat)<br>[Improve this entry](../../CONTRIBUTING.md) and your name appears here.</sub>
+<!-- CONTRIBUTORS:END -->

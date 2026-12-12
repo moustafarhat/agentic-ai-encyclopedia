@@ -61,3 +61,9 @@ class Invoice(BaseModel):
 2. OpenAI, 2024. *Introducing Structured Outputs in the API.* https://openai.com/index/introducing-structured-outputs-in-the-api/
 3. Tam et al., 2024. *Let Me Speak Freely? A Study on the Impact of Format Restrictions on Performance of Large Language Models.* https://arxiv.org/abs/2408.02442
 4. JSON Schema specification. https://json-schema.org
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

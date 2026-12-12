@@ -56,3 +56,9 @@ W' = W + ΔW = W + B·A        حيث A بحجم r × d و B بحجم d × r و 
 3. Wei et al., 2021. *Finetuned Language Models Are Zero-Shot Learners* (FLAN). https://arxiv.org/abs/2109.01652
 4. Zhou et al., 2023. *LIMA: Less Is More for Alignment.* https://arxiv.org/abs/2305.11206
 5. Hugging Face. *PEFT documentation.* https://huggingface.co/docs/peft
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->

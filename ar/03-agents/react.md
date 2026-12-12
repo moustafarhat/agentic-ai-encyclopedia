@@ -62,3 +62,9 @@ flowchart LR
 2. صفحة المشروع مع الموجّهات والشيفرة. https://react-lm.github.io
 3. Press et al., 2022. *Measuring and Narrowing the Compositionality Gap in Language Models* (Self-Ask). https://arxiv.org/abs/2210.03350
 4. Karpas et al., 2022. *MRKL Systems: A modular, neuro-symbolic architecture.* https://arxiv.org/abs/2205.00445
+
+<!-- CONTRIBUTORS:START -->
+---
+
+<sub>✍️ **كتابة:** [@moustafarhat](https://github.com/moustafarhat)<br>[حسّن هذا المدخل](../../CONTRIBUTING.md) ويظهر اسمك هنا.</sub>
+<!-- CONTRIBUTORS:END -->
